@@ -1,0 +1,12 @@
+{
+  "_설명": "표준 열 이름 → 실제 파일의 시트·열 이름. 다른 회사 파일은 이 파일만 고친다. 없는 열은 null로 두면 해당 지표가 '데이터 없음'으로 표시된다.",
+  "employees": {"sheet": "v_employees_current", "emp_id": "employee_id", "as_of": "as_of", "division": "division_name", "team": "org_unit_name",
+                "hire_date": "hire_date", "tenure_years": "tenure_years", "emp_type": "employment_type", "grade_level": "grade_title",
+                "base_salary_10k": "base_annual_krw10k", "leave_granted": "annual_leave_granted", "leave_used": "annual_leave_used", "age": "age"},
+  "attendance": {"sheet": "v_attendance_monthly", "emp_id": "employee_id", "month": "pay_month", "overtime_h": "overtime_hours",
+                 "absent_days": "absent_days", "scheduled_days": "scheduled_days"},
+  "exits": {"sheet": "퇴사라벨", "emp_id": "employee_id", "exit_date": "left_date", "exit_type": "left_type", "observed_until": "observed_until",
+            "voluntary_value": "자발적"},
+  "training": {"sheet": "hr_training_enrollments", "emp_id": "employee_id", "hours": "hours", "completed_at": "completed_at"},
+  "recruiting": {"sheet": null, "posting_date": null, "hire_date": null, "headcount_plan": null}
+}

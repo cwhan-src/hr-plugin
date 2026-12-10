@@ -1,0 +1,12 @@
+{
+  "_설명": "경고 기준선과 그때 HR이 하는 일. 회사가 값을 바꿔 쓴다.",
+  "high_risk_share_pct": {"warn": 25.0, "action": "부서 고위험 비중이 이 값 이상이면 HRBP가 2주 안에 부서장 면담·최근 조직 변화 확인"},
+  "high_risk_share_mom_pp": {"warn": 10.0, "action": "부서 고위험 비중이 전월보다 이 값(%p) 이상 늘면 HRBP 확인"},
+  "overtime_rising_months": {"warn": 3, "action": "월 평균 초과근무가 이 개월 수만큼 연속 증가하면 조직 진단·업무 재분배"},
+  "overtime_monthly_h": {"warn": 10.0, "action": "부서 월 평균 초과근무가 이 시간 이상이면 충원·업무량 검토"},
+  "first_year_exit_pct": {"warn": 10.0, "action": "1년 미만 이탈률이 이 값 이상이면 온보딩·채용 경로 점검"},
+  "voluntary_share_pct": {"warn": 70.0, "action": "자발 퇴직 비중이 이 값 이상이면 처우·관리자 요인 점검"},
+  "leave_usage_pct": {"warn_below": 50.0, "action": "연차 사용률이 이 값 미만인 부서는 휴가 사용 독려·업무 공백 대책"},
+  "absence_pct": {"warn": 2.0, "action": "결근율이 이 값 이상이면 근태 면담·건강 상태 확인(병가 정보는 점수에 쓰지 않음)"},
+  "min_cell_n": 5
+}

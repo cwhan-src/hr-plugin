@@ -1,0 +1,16 @@
+{
+  "name": "hr-team",
+  "owner": {
+    "name": "cwhan-src"
+  },
+  "metadata": {
+    "description": "HR 팀용 플러그인 목록: 퇴직 위험 분석과 대시보드"
+  },
+  "plugins": [
+    {
+      "name": "hr-plugin",
+      "source": "./",
+      "description": "HR 퇴직 위험 분석(/hr-risk)과 대시보드(/make-dashboard) 플러그인"
+    }
+  ]
+}

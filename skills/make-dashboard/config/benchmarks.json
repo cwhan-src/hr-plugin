@@ -1,0 +1,77 @@
+{
+ "_설명": "공식 통계 비교 기준선(2026-12 확인 기준). 합성·자사 데이터 값과 섞지 않고 비교선으로만 쓴다. 공표 주기마다 base_year와 값을 갱신한다.",
+ "items": [
+  {
+   "metric_id": "turnover_rate",
+   "name_ko": "월 이직률",
+   "definition": "이직률(%) = 이직자 수 ÷ {(조사기준월 근로자 수 + 조사기준전월 근로자 수) ÷ 2} × 100 (근로자=상용+임시·일용, 기타종사자 제외)",
+   "value": 5.2,
+   "unit": "%",
+   "base_year": "2026.10",
+   "population": "종사자 1인 이상 사업체(상용+임시일용)",
+   "source_org": "사업체노동력조사(고용노동부)",
+   "url": "https://laborstat.moel.go.kr/lsm/bbs/selectBbsDetail.do?bbsId=LSS110&bbsSn=39",
+   "note": "잠정치, 월간(익월 말 공표). 전년동월 +0.9%p. 이직자 1,004천명(+23.1%). 2025년 11월은 4.4%. 산업·규모별 개별 셀 값은 인증키 없어 미확인(KOSIS DT_118N_MON066)."
+  },
+  {
+   "metric_id": "voluntary_turnover",
+   "name_ko": "자발적 이직 비중(계산값)",
+   "definition": "자발 비중 = 305/1,004 (자발적 이직자 ÷ 전체 이직자)",
+   "value": 30.4,
+   "unit": "%",
+   "base_year": "2026.10",
+   "population": "사업체노동력조사 대상",
+   "source_org": "사업체노동력조사 수치로 노트가 산출",
+   "url": "",
+   "note": "노트 자체 계산값(≈30.4%), 공식 공표 아님."
+  },
+  {
+   "metric_id": "new_hires",
+   "name_ko": "월 입직률",
+   "definition": "입직률(%) = 입직자 수 ÷ {(조사기준월 근로자 + 조사기준전월 근로자) ÷ 2} × 100",
+   "value": 5.3,
+   "unit": "%",
+   "base_year": "2026.10",
+   "population": "종사자 1인 이상 사업체(상용+임시일용)",
+   "source_org": "사업체노동력조사(고용노동부)",
+   "url": "https://laborstat.moel.go.kr/lsm/bbs/selectBbsDetail.do?bbsId=LSS110&bbsSn=39",
+   "note": "전년동월 +1.1%p. 입직자 1,031천명(+26.5%)."
+  },
+  {
+   "metric_id": "avg_tenure",
+   "name_ko": "평균 근속연수",
+   "definition": "현 사업체 입사일부터 조사기준일까지 근무기간(수습 포함, 휴직 제외, 재고용 시 이전 기간 제외)",
+   "value": 7.1,
+   "unit": "년",
+   "base_year": "2025",
+   "population": "상용근로자 5인 이상 사업체의 상용근로자",
+   "source_org": "고용형태별근로실태조사(고용노동부) / e-나라지표",
+   "url": "https://www.index.go.kr/unify/idx-info.do?idxCd=1486",
+   "note": "추이: 2021 7.0, 2022 7.2, 2023 6.6, 2024 6.8, 2025 7.1. 평균연령 44.6세(2025). 연간."
+  },
+  {
+   "metric_id": "labor_cost_per_head",
+   "name_ko": "1인당 월평균 노동비용",
+   "definition": "상용근로자 1명 고용에 드는 제반 비용(직접+간접)",
+   "value": 6681,
+   "unit": "천원/월",
+   "base_year": "2025 회계연도",
+   "population": "상용 10인 이상 회사법인",
+   "source_org": "기업체노동비용조사(고용노동부)",
+   "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20023",
+   "note": "전년비 +5.0%. 직접 5,295 + 간접 1,386천원; 법정 503, 법정외 복지 303. 산업별: 금융보험 12,100 > 전기가스 10,631 > 제조 7,631 > 숙박음식 4,147 > 사업시설 3,363. 규모별 300인 미만 5,364 / 300인 이상 8,290천원. 연간(9월 공표)."
+  },
+  {
+   "metric_id": "hiring_lead_time",
+   "name_ko": "미충원율(대체 지표)",
+   "definition": "미충원율(%) = 미충원인원 ÷ 구인인원 × 100",
+   "value": 6.5,
+   "unit": "%",
+   "base_year": "2026 1분기",
+   "population": "직종별사업체노동력조사 대상",
+   "source_org": "직종별사업체노동력조사(고용노동부)",
+   "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19590",
+   "note": "2026-06-30 공표 최신값(2026-12 확인). 이전 값 8.4%(2025 3분기)에서 교체. 리드타임 아님(채용 난이도 프록시)."
+  }
+ ]
+}

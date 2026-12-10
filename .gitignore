@@ -1,0 +1,13 @@
+# 교안 6-3: 데이터 엑셀은 올리지 않는다
+*.xlsx
+*.xls
+*.csv
+# 이 저장소는 플러그인(.claude-plugin, skills, README, LICENSE)만 올린다
+data/
+dist/
+output/
+evals/
+*.zip
+PLAN.md
+__pycache__/
+*.pyc
