@@ -1,6 +1,6 @@
 {
   "name": "hr-plugin",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "HR 퇴직 위험 분석(/hr-risk: 등급 모드 C·생존분석 모드 S)과 대시보드(/make-dashboard) 플러그인",
   "author": {
     "name": "cwhan-src"
