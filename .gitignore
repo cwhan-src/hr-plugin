@@ -13,3 +13,4 @@ __pycache__/
 *.pyc
 # 시험 결과 CSV(인사 데이터 아님)는 README가 가리키므로 올린다
 !tests/*.csv
+validation_report.txt
