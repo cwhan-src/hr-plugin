@@ -5,5 +5,10 @@
   "author": {
     "name": "cwhan-src"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://github.com/cwhan-src/hr-plugin",
+  "repository": "https://github.com/cwhan-src/hr-plugin",
+  "documentationUrl": "https://github.com/cwhan-src/hr-plugin#readme",
+  "supportUrl": "https://github.com/cwhan-src/hr-plugin/issues",
+  "icon": "./.claude-plugin/icon.png"
 }
