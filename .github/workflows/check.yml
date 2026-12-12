@@ -1,0 +1,28 @@
+name: 플러그인 검사
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 의존성 설치
+        run: pip install pandas openpyxl numpy
+      - name: plugin.json·marketplace.json 형식 검사
+        run: |
+          python -m json.tool .claude-plugin/plugin.json > /dev/null
+          python -m json.tool .claude-plugin/marketplace.json > /dev/null
+      - name: hr-risk 검증 (T1~T3, S1~S5)
+        run: python skills/hr-risk/scripts/validate.py --out "$RUNNER_TEMP"
+      - name: make-dashboard 자체 점검 (T1~T3)
+        run: python skills/make-dashboard/scripts/selftest.py
