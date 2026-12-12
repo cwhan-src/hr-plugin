@@ -1,3 +1,9 @@
+# validate.py 참고 코드
+
+- 복원 위치: `{코드폴더}/scripts/validate.py` (SKILL.md 0단계)
+- 줄 수: 133줄. 아래 블록 안의 내용을 한 글자도 바꾸지 않고 그대로 저장한다.
+
+```python
 """hr-risk 검증: T1~T3(모드 C 회귀) + S1~S5(모드 S 구조). 기대값은 references/survival.md 2절·references/examples.md.
 
 사용: python validate.py [--ab-inputs <T1~T3_결과.xlsx가 있는 폴더>] [--out 폴더]
@@ -131,3 +137,4 @@ if __name__ == "__main__":
     out.write_text(text, encoding="utf-8")
     print(text)
     sys.exit(1 if fails else 0)
+```

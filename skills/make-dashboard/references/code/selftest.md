@@ -1,3 +1,9 @@
+# selftest.py 참고 코드
+
+- 복원 위치: `{코드폴더}/scripts/selftest.py` (SKILL.md 0단계)
+- 줄 수: 96줄. 아래 블록 안의 내용을 한 글자도 바꾸지 않고 그대로 저장한다.
+
+```python
 """make-dashboard 자체 점검: 빈 등급(T1~T3) 집계, 기준일 불일치 중단, 실무 대시보드(M1~M3).
 
 사용: python selftest.py [<원본.xlsx> [<퇴직위험_결과_YYYYMM.xlsx> [<hr-risk 모드 S 출력 폴더>]]]   (통과하면 exit 0)
@@ -94,3 +100,4 @@ if __name__ == "__main__":
         if hasattr(_s, "reconfigure"):
             _s.reconfigure(errors="replace")
     main()
+```

@@ -46,4 +46,4 @@ SKILL.md 절차에서 `[중단]`이나 FAIL이 나왔을 때, 또는 기준일·
 ## 6. 범위와 한계
 - 입력은 이 회사 HR 시트 구조(필수 시트 5개)만 다룬다. 다른 구조의 파일은 열을 맞춰 추측하지 않는다(열 뜻을 잘못 맞추면 오류 없이 점수가 틀리기 때문).
 - 점수는 이 데이터 안에서의 순위다. 다른 회사·다른 달의 점수와 바로 비교하지 않는다(비교 대상 인원이 바뀌면 같은 점수도 뜻이 달라지기 때문).
-- 기준을 바꾸면 SKILL.md, `rules.md`·`survival.md`, `scripts/hr_risk.py`·`scripts/survival.py`를 함께 고치고 `validate.py`를 다시 돌린다.
+- 기준을 바꾸면 SKILL.md, `rules.md`·`survival.md`, `references/code/hr_risk.md`·`references/code/survival.md`를 함께 고치고 `validate.py`를 다시 돌린다.

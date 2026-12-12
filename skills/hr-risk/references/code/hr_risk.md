@@ -1,3 +1,9 @@
+# hr_risk.py 참고 코드
+
+- 복원 위치: `{코드폴더}/scripts/hr_risk.py` (SKILL.md 0단계)
+- 줄 수: 303줄. 아래 블록 안의 내용을 한 글자도 바꾸지 않고 그대로 저장한다.
+
+```python
 """HR 퇴직 위험 순위 산출 (hr-risk 스킬).
 
 사용: python hr_risk.py <인사데이터.xlsx> [--out 폴더] [--as-of YYYY-MM-DD]
@@ -301,3 +307,4 @@ if __name__ == "__main__":
         if hasattr(_s, "reconfigure"):
             _s.reconfigure(errors="replace")
     main()
+```

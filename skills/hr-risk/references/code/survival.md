@@ -1,3 +1,9 @@
+# survival.py 참고 코드
+
+- 복원 위치: `{코드폴더}/scripts/survival.py` (SKILL.md 0단계)
+- 줄 수: 473줄. 아래 블록 안의 내용을 한 글자도 바꾸지 않고 그대로 저장한다.
+
+```python
 """hr-risk 모드 S(생존/시간축) 분석. 규칙 R-01~R-20·가드레일 G-01~G-12는 references/survival.md.
 
 사용: python survival.py <인사데이터.xlsx> [--out 폴더] [--seed 42]
@@ -471,3 +477,4 @@ if __name__ == "__main__":
     ap.add_argument("--seed", type=int, default=42)
     a = ap.parse_args()
     run(a.xlsx, a.out, a.seed)
+```

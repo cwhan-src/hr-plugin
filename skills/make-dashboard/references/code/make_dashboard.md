@@ -1,3 +1,9 @@
+# make_dashboard.py 참고 코드
+
+- 복원 위치: `{코드폴더}/scripts/make_dashboard.py` (SKILL.md 0단계)
+- 줄 수: 430줄. 아래 블록 안의 내용을 한 글자도 바꾸지 않고 그대로 저장한다.
+
+```python
 """퇴직위험 결과 엑셀 -> 단일 HTML 대시보드 2종 (make-dashboard 스킬).
 
 사용: python make_dashboard.py <퇴직위험_결과_YYYYMM.xlsx> [--raw 인사데이터.xlsx] [--out 폴더]
@@ -428,3 +434,4 @@ if __name__ == "__main__":
         if hasattr(_s, "reconfigure"):
             _s.reconfigure(errors="replace")
     main()
+```

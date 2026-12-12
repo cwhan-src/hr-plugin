@@ -9,11 +9,11 @@
 - 우리 회사 열 이름이 다르면 `skills/make-dashboard/config/columns.json`만 고친다(코드는 수정하지 않는다). 없는 열은 `null`로 둔다.
 - 경고 기준선은 `config/thresholds.json`에서 바꾼다.
 
-## 3. 실행 (플러그인 폴더에서 순서대로)
+## 3. 실행 (작업 폴더에서 순서대로, 두 스킬의 코드 준비를 마친 뒤)
 ```bash
-python skills/hr-risk/scripts/hr_risk.py data/{원본}.xlsx --out output            # 위험 등급(모드 C)
-python skills/hr-risk/scripts/survival.py data/{원본}.xlsx --out output/v2        # 생존분석(모드 S, 날짜 열 있을 때)
-python skills/make-dashboard/scripts/hr_metrics.py --raw data/{원본}.xlsx --result output/퇴직위험_결과_YYYYMM.xlsx --survival output/v2 --out output
+python .hr-plugin-code/hr-risk/scripts/hr_risk.py data/{원본}.xlsx --out output            # 위험 등급(모드 C)
+python .hr-plugin-code/hr-risk/scripts/survival.py data/{원본}.xlsx --out output/v2        # 생존분석(모드 S, 날짜 열 있을 때)
+python .hr-plugin-code/make-dashboard/scripts/hr_metrics.py --raw data/{원본}.xlsx --result output/퇴직위험_결과_YYYYMM.xlsx --survival output/v2 --out output
 ```
 - 출력: `dashboard_YYYYMM.html`(내부 HR용), `지표_YYYYMM.xlsx`, `월간요약_YYYYMM.md`. 같은 달에 다시 돌리면 덮어쓰고, 다른 달 파일은 그대로 남는다. 원본은 수정하지 않는다.
 

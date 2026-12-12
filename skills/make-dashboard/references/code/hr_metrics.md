@@ -1,3 +1,9 @@
+# hr_metrics.py 참고 코드
+
+- 복원 위치: `{코드폴더}/scripts/hr_metrics.py` (SKILL.md 0단계)
+- 줄 수: 761줄. 아래 블록 안의 내용을 한 글자도 바꾸지 않고 그대로 저장한다.
+
+```python
 """실무형 HR 대시보드: 지표 20개(+선택 2개) → dashboard_YYYYMM.html, 지표_YYYYMM.xlsx, 월간요약_YYYYMM.md.
 
 사용: python hr_metrics.py --raw <원본 인사데이터.xlsx> --result <hr-risk 결과(모드 C).xlsx> [--survival <hr-risk 모드 S 출력 폴더>] [--out 폴더]
@@ -759,3 +765,4 @@ if __name__ == "__main__":
         if hasattr(_s, "reconfigure"):
             _s.reconfigure(errors="replace")
     main()
+```
